@@ -1,31 +1,30 @@
-# PSO on Rosenbrock and Rastrigin
+# PSO روی توابع Rosenbrock و Rastrigin
 
-Particle Swarm Optimization (Chapter 4, metaheuristic algorithms) applied to two
-benchmark functions (10 dimensions), with sensitivity analysis of the free parameters.
+الگوریتم بهینه‌سازی ازدحام ذرات (PSO) از فصل ۴ (الگوریتم‌های فراابتکاری) روی دو تابع محک (۱۰ بعدی)، همراه با تحلیل حساسیت پارامترهای آزاد.
 
-## Files
-- `pso.py` – PSO implementation and the two benchmark functions
-- `main.py` – baseline run, sensitivity analysis, saving of all outputs
-- `results/` – generated outputs (CSV, PNG, TXT)
+## فایل‌ها
+- `pso.py` – پیاده‌سازی PSO و دو تابع محک
+- `main.py` – اجرای پایه، تحلیل حساسیت و ذخیره‌ی همه‌ی خروجی‌ها
+- `results/` – خروجی‌های تولیدشده (CSV، PNG، TXT)
 
-## Run
+## اجرا
 ```bash
 pip install -r requirements.txt
-python main.py        # about 30 seconds
+python main.py        # حدود ۳۰ ثانیه
 ```
 
-## Setup
-| Function | Range | True optimum |
+## تنظیمات
+| تابع | بازه | نقطه‌ی بهینه‌ی واقعی |
 |---|---|---|
 | Rosenbrock | [-5, 10] | f(1,…,1) = 0 |
 | Rastrigin | [-5.12, 5.12] | f(0,…,0) = 0 |
 
-Free parameters (baseline): population 40, iterations 500, w = 0.7, c1 = 1.5, c2 = 1.5.
-Velocity is clamped to 20% of the search range; positions are clipped to the bounds.
+پارامترهای آزاد (حالت پایه): جمعیت ۴۰، تعداد تکرار ۵۰۰، w = 0.7، c1 = 1.5، c2 = 1.5.
+سرعت ذرات به ۲۰٪ از طول بازه‌ی جستجو محدود شده و موقعیت‌ها در مرزهای بازه برش می‌خورند.
 
-## Outputs (`results/`)
-- `free_parameters.csv` – free parameters and their values
-- `baseline_results.csv`, `optimum_report.txt` – optimum found, accuracy (error vs. true optimum), population and iterations used
-- `convergence.png` – mean ± std convergence curves over 30 independent runs
-- `sensitivity.csv`, `sensitivity_<param>.png` – one-at-a-time sensitivity (20 runs per setting)
-- `sensitivity_summary.csv` – ranking of parameters by how much they change the result
+## خروجی‌ها (`results/`)
+- `free_parameters.csv` – پارامترهای آزاد و مقدارهای آن‌ها
+- `baseline_results.csv` و `optimum_report.txt` – نقطه‌ی بهینه‌ی یافته‌شده، دقت (خطا نسبت به بهینه‌ی واقعی)، و جمعیت و تعداد تکرار استفاده‌شده
+- `convergence.png` – نمودار همگرایی (میانگین ± انحراف معیار) روی ۳۰ اجرای مستقل
+- `sensitivity.csv` و `sensitivity_<param>.png` – تحلیل حساسیت یک‌به‌یک (هر بار یک پارامتر تغییر می‌کند، ۲۰ اجرا برای هر تنظیم)
+- `sensitivity_summary.csv` – رتبه‌بندی پارامترها بر اساس میزان اثرشان روی نتیجه
