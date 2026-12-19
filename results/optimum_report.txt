@@ -1,0 +1,11 @@
+Rosenbrock (10D)
+  Optimum found: f = 7.505195e-03 (true optimum 0.0)
+  Position: [1.0006, 1.0008, 1.0013, 1.0024, 1.0051, 1.0096, 1.0183, 1.0363, 1.0743, 1.1541]
+  Settings: population = 40, iterations = 500, w = 0.7, c1 = 1.5, c2 = 1.5
+  Over 30 runs: mean = 2.3120e+00, std = 2.0925e+00
+
+Rastrigin (10D)
+  Optimum found: f = 1.989918e+00 (true optimum 0.0)
+  Position: [0.0, 0.0, -0.0, 0.995, 0.0, -0.0, 0.0, -0.995, -0.0, -0.0]
+  Settings: population = 40, iterations = 500, w = 0.7, c1 = 1.5, c2 = 1.5
+  Over 30 runs: mean = 7.2300e+00, std = 3.0606e+00

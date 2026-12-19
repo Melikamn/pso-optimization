@@ -1,0 +1,8 @@
+parameter,value,description
+n_particles (population),40.0,Number of particles
+n_iter (iterations),500.0,Number of iterations
+w (inertia),0.7,Weight of previous velocity
+c1 (cognitive),1.5,Pull toward particle's own best
+c2 (social),1.5,Pull toward swarm's best
+dim,10.0,Problem dimension
+runs,30.0,Independent runs (seeds 0..N-1)
